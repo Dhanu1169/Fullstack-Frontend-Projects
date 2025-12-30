@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+    <!-- MODE SELECTION -->
+    <div id="mode-selection" class="mode-selection">
+        <button id="friend-mode" class="mode-button">Play with Friend</button>
+        <button id="ai-mode" class="mode-button">Play with AI</button>
+    </div>
+
+    <!-- GAME BOARD -->
+    <div id="game-container" class="container hide">
+        <button class="button-option"></button>
+        <button class="button-option"></button>
+        <button class="button-option"></button>
+        <button class="button-option"></button>
+        <button class="button-option"></button>
+        <button class="button-option"></button>
+        <button class="button-option"></button>
+        <button class="button-option"></button>
+        <button class="button-option"></button>
+    </div>
+
+    <button id="restart" class="hide">Restart</button>
+</div>
+
+<!-- POPUP -->
+<div class="popup hide">
+    <p id="message"></p>
+    <button id="new-game">New Game</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

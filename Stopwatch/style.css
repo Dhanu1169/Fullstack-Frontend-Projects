@@ -1,0 +1,162 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Roboto:wght@300;400;500&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 🌈 Animated Background */
+body {
+  min-height: 100vh;
+  background: linear-gradient(270deg, #ff0080, #7928ca, #00c6ff, #00ff99);
+  background-size: 800% 800%;
+  animation: gradientBG 15s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Roboto", sans-serif;
+  overflow-x: hidden;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* 🧊 Glass Container */
+.container {
+  width: 420px;
+  backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding-bottom: 50px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+  animation: popIn 1.2s ease;
+  transform-style: preserve-3d;
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8) rotateX(20deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) rotateX(0);
+  }
+}
+
+/* ⏱ Neon Timer */
+.timer-Display {
+  padding: 40px 0;
+  font-family: "Orbitron", sans-serif;
+  font-size: 3rem;
+  text-align: center;
+  color: #00ffea;
+  text-shadow:
+    0 0 10px #00ffea,
+    0 0 20px #00ffea,
+    0 0 40px #00ffea;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 20px 20px 0 0;
+}
+
+/* 📋 Laps */
+.laps {
+  list-style: none;
+  max-height: 150px;
+  overflow-y: auto;
+  margin: 15px;
+  color: white;
+  font-size: 1rem;
+}
+
+.laps li {
+  background: rgba(255,255,255,0.15);
+  margin: 8px 0;
+  padding: 8px;
+  border-radius: 8px;
+  animation: slideIn 0.4s ease;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* 🎮 Buttons Grid */
+.buttons {
+  width: 90%;
+  margin: 30px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* 🔘 3D Neon Buttons */
+.buttons button {
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 500;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ffffff, #dcdcdc);
+  color: #111;
+  box-shadow:
+    0 8px 15px rgba(0,0,0,0.3),
+    inset 0 -3px 6px rgba(0,0,0,0.2);
+  transition: all 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ✨ Glow Hover */
+.buttons button:hover {
+  transform: translateY(-4px) scale(1.05);
+  background: linear-gradient(135deg, #00ffea, #00bcd4);
+  color: #000;
+  box-shadow:
+    0 0 15px #00ffea,
+    0 0 30px #00ffea;
+}
+
+/* 👇 Press Effect */
+.buttons button:active {
+  transform: translateY(2px) scale(0.95);
+}
+
+/* 🌊 Ripple Effect */
+.buttons button::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: -100%;
+  background: rgba(255,255,255,0.4);
+  transform: skewX(-30deg);
+  transition: 0.5s;
+}
+
+.buttons button:hover::after {
+  left: 120%;
+}
+
+/* 🖱 Smooth Scrollbar */
+.laps::-webkit-scrollbar {
+  width: 5px;
+}
+
+.laps::-webkit-scrollbar-thumb {
+  background: #00ffea;
+  border-radius: 10px;
+}

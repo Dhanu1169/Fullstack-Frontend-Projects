@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxury Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- 🌸 WELCOME CUTOUT SCREEN -->
+<div class="welcome-screen">
+  <div class="welcome-content">
+    <h1>Welcome</h1>
+    <p>Discover Weather with Style</p>
+    <button id="enterBtn">Enter</button>
+  </div>
+</div>
+
+<!-- 🌟 MAIN APP -->
+<div class="container hidden">
+  <div class="wrapper">
+
+    <div class="img_section">
+      <div class="default_info">
+        <h2 class="default_day">Sunday</h2>
+        <span class="default_date">18 September 2023</span>
+        <div class="icons"></div>
+      </div>
+    </div>
+
+    <div class="content_section">
+      <form>
+        <input type="text" placeholder="Search Location" class="input_field" />
+        <button class="btn_search">Search</button>
+      </form>
+
+      <div class="day_info"></div>
+
+      <div class="list_content">
+        <ul></ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
